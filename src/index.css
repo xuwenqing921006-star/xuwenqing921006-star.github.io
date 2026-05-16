@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply min-h-screen bg-background text-on-background antialiased;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}
+
+@layer utilities {
+  .ink-border {
+    border: 3px solid theme('colors.primary');
+  }
+
+  .hard-shadow {
+    box-shadow: 4px 4px 0px 0px theme('colors.primary-container');
+  }
+
+  .hard-shadow-sm {
+    box-shadow: 2px 2px 0px 0px theme('colors.primary-container');
+  }
+
+  .hard-shadow-hover:hover {
+    box-shadow: 2px 2px 0px 0px theme('colors.primary-container');
+    transform: translate(2px, 2px);
+  }
+
+  .tape-strip-home {
+    background-color: #e5e0d8;
+    opacity: 0.8;
+    clip-path: polygon(5% 0, 100% 5%, 95% 100%, 0 95%);
+  }
+
+  .tape-strip {
+    position: absolute;
+    width: 60px;
+    height: 16px;
+    background-color: rgba(229, 224, 216, 0.8);
+    transform: rotate(-45deg);
+    z-index: 10;
+  }
+
+  .tape-strip-contact {
+    background-color: rgba(229, 224, 216, 0.8);
+    clip-path: polygon(0% 10%, 10% 0%, 90% 5%, 100% 15%, 95% 90%, 85% 100%, 10% 95%, 0% 85%);
+  }
+
+  .wobbly-border {
+    border: 3px solid #1d1c17;
+    border-radius: 4px 8px 3px 6px / 6px 3px 8px 4px;
+  }
+
+  .wobbly-divider {
+    border-bottom: 2px dashed #1d1c17;
+  }
+
+  .hand-drawn-bg {
+    background-image: radial-gradient(#c4c7c7 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}

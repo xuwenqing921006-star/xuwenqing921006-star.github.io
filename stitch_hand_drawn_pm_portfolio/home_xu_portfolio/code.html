@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>XU - Personal Portfolio</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Karla:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "on-surface": "#1d1c17",
+                    "surface-container": "#f2ede5",
+                    "secondary-fixed-dim": "#ffb3ae",
+                    "outline-variant": "#c4c7c7",
+                    "tertiary-container": "#002c5d",
+                    "error-container": "#ffdad6",
+                    "secondary": "#b71422",
+                    "surface-container-highest": "#e7e2da",
+                    "surface-container-low": "#f8f3eb",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#32302b",
+                    "secondary-fixed": "#ffdad7",
+                    "on-primary-container": "#959494",
+                    "tertiary": "#001837",
+                    "surface-bright": "#fef9f0",
+                    "background": "#fef9f0",
+                    "surface": "#fef9f0",
+                    "primary": "#181919",
+                    "tertiary-fixed-dim": "#a9c7ff",
+                    "inverse-on-surface": "#f5f0e8",
+                    "on-tertiary-fixed": "#001b3d",
+                    "on-tertiary-container": "#6995dd",
+                    "on-tertiary-fixed-variant": "#0a4689",
+                    "primary-container": "#2d2d2d",
+                    "primary-fixed-dim": "#c8c6c6",
+                    "secondary-container": "#db3237",
+                    "on-secondary-container": "#fffbff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#930014",
+                    "primary-fixed": "#e4e2e1",
+                    "outline": "#747878",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#ede7df",
+                    "surface-variant": "#e7e2da",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#474747",
+                    "tertiary-fixed": "#d6e3ff",
+                    "surface-tint": "#5f5e5e",
+                    "on-surface-variant": "#444748",
+                    "inverse-primary": "#c8c6c6",
+                    "on-primary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#1b1c1c",
+                    "on-secondary-fixed": "#410004",
+                    "on-background": "#1d1c17",
+                    "surface-dim": "#ded9d1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-overlap": "-4px",
+                    "unit": "8px",
+                    "margin-desktop": "40px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-sm": [
+                            "bricolageGrotesque"
+                    ],
+                    "headline-lg": [
+                            "bricolageGrotesque"
+                    ],
+                    "body-md": [
+                            "karla"
+                    ],
+                    "body-lg": [
+                            "karla"
+                    ],
+                    "headline-md": [
+                            "bricolageGrotesque"
+                    ],
+                    "label-md": [
+                            "karla"
+                    ],
+                    "headline-lg-mobile": [
+                            "bricolageGrotesque"
+                    ]
+            },
+            "fontSize": {
+                    "headline-sm": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "800"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "fontWeight": "800"
+                            }
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom utilities for the specific brutalist design language */
+        .ink-border { border: 3px solid theme('colors.primary'); }
+        .hard-shadow { box-shadow: 4px 4px 0px theme('colors.primary-container'); }
+        .hard-shadow-sm { box-shadow: 2px 2px 0px theme('colors.primary-container'); }
+        .tape-strip {
+            background-color: #e5e0d8;
+            opacity: 0.8;
+            clip-path: polygon(5% 0, 100% 5%, 95% 100%, 0 95%);
+        }
+    </style>
+</head>
+<body class="bg-background min-h-screen flex flex-col overflow-x-hidden selection:bg-surface-container selection:text-primary">
+<!-- TopAppBar -->
+<header class="w-full py-6 bg-background dark:bg-background border-b-2 border-dashed border-outline-variant relative z-50">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed hover:-rotate-2 transition-transform duration-200" href="#">XU</a>
+<!-- Web Navigation Cluster -->
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="font-headline-sm text-headline-sm lg:font-label-md lg:text-label-md text-secondary dark:text-secondary-fixed border-b-2 border-dashed border-secondary hover:text-secondary dark:hover:text-secondary-fixed transition-all duration-200 -rotate-1" href="#">Home</a>
+<a class="font-headline-sm text-headline-sm lg:font-label-md lg:text-label-md text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-all duration-200" href="#">Works</a>
+<a class="font-headline-sm text-headline-sm lg:font-label-md lg:text-label-md text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-all duration-200" href="#">About</a>
+<a class="font-headline-sm text-headline-sm lg:font-label-md lg:text-label-md text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-all duration-200" href="#">Contact</a>
+</nav>
+<!-- Mobile Menu Toggle (Decorative for structural integrity) -->
+<button class="md:hidden flex flex-col gap-1 p-2">
+<span class="w-6 h-0.5 bg-primary block"></span>
+<span class="w-6 h-0.5 bg-primary block translate-x-1"></span>
+<span class="w-6 h-0.5 bg-primary block"></span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop flex flex-col justify-center py-20 relative">
+<!-- Background Decor: Tape Strip -->
+<div class="absolute top-10 right-10 w-32 h-8 tape-strip rotate-[15deg] z-0"></div>
+<div class="absolute bottom-20 left-4 w-24 h-6 tape-strip rotate-[-10deg] z-0"></div>
+<!-- Hero Section -->
+<section class="relative z-10 w-full max-w-4xl mx-auto flex flex-col items-center text-center gap-12">
+<!-- Headline Cluster with Asymmetry -->
+<div class="relative w-full">
+<!-- Decorative dashed underline under "A" -->
+<svg class="absolute top-4 md:top-8 left-[10%] md:left-[20%] w-16 h-8 text-outline-variant -z-10 rotate-[-5deg]" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 100 20">
+<path d="M0,10 Q50,0 100,10" stroke-dasharray="4 4"></path>
+</svg>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary leading-tight flex flex-col md:flex-row flex-wrap justify-center items-center gap-4">
+<span class="inline-block rotate-[-2deg]">A</span>
+<!-- Highlighted Box mimicking a marker swipe or post-it -->
+<span class="inline-block relative">
+<span class="absolute inset-0 bg-surface-container border-2 border-dashed border-primary rotate-[1deg] translate-y-1 -translate-x-1 z-[-1]"></span>
+<span class="relative px-2 py-1 text-primary z-10">Product</span>
+</span>
+<span class="inline-block rotate-[2deg] text-secondary">Manager</span>
+</h1>
+<p class="mt-6 font-body-md text-body-md md:font-body-lg md:text-body-lg text-on-surface-variant max-w-xl mx-auto rotate-[-1deg]">
+                    Turning messy ideas into shipped products. Focused on intuitive brutalism and authentic imperfection in digital spaces.
+                </p>
+</div>
+<!-- CTA Area with Scribble -->
+<div class="relative mt-8 group inline-block">
+<!-- Scribble Arrow Pointing to CTA -->
+<svg class="absolute -top-16 -left-20 w-24 h-24 text-secondary rotate-[15deg] transition-transform duration-300 group-hover:rotate-[20deg]" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewbox="0 0 100 100">
+<!-- Wobbly path -->
+<path d="M20,80 Q30,40 70,30 T85,35" stroke-dasharray="4 4"></path>
+<!-- Arrow head -->
+<polyline points="75,20 85,35 70,45"></polyline>
+</svg>
+<button class="font-label-md text-label-md text-primary bg-surface-container-lowest py-4 px-8 rounded ink-border hard-shadow rotate-[-2deg] hover:bg-secondary hover:text-white hover:hard-shadow-sm hover:rotate-0 hover:translate-y-0.5 hover:translate-x-0.5 transition-all duration-200">
+                    Contact Me
+                </button>
+</div>
+</section>
+<!-- Bento Grid Snippet (Demonstrating layered/tactile layout) -->
+<section class="mt-32 w-full grid grid-cols-1 md:grid-cols-12 gap-gutter relative z-10 pb-20">
+<!-- Card 1 -->
+<div class="md:col-span-7 bg-surface-container-lowest p-6 rounded ink-border hard-shadow rotate-[1deg] hover:rotate-0 transition-transform duration-200 relative group">
+<div class="absolute -top-3 -right-3 w-8 h-8 bg-surface-container rotate-12 ink-border z-10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] text-primary">push_pin</span>
+</div>
+<div class="border-b-2 border-dashed border-outline-variant pb-4 mb-4 flex justify-between items-center">
+<h3 class="font-headline-sm text-headline-sm text-primary">Latest Work</h3>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface px-2 py-1 rounded border border-outline-variant border-dashed">2024</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Shipped an end-to-end user onboarding flow that increased retention by 22%. Emphasized raw user testing over polished prototypes.
+                </p>
+</div>
+<!-- Card 2 (Post-it style) -->
+<div class="md:col-span-5 bg-surface-container p-6 rounded ink-border hard-shadow rotate-[-2deg] hover:rotate-0 transition-transform duration-200 mt-8 md:mt-0 ml-0 md:ml-stack-overlap z-20">
+<h3 class="font-headline-sm text-headline-sm text-secondary mb-4">Currently</h3>
+<ul class="font-body-md text-body-md text-on-surface space-y-3">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary mt-0.5">check_box</span>
+                        Exploring tactile UI
+                    </li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary mt-0.5">check_box</span>
+                        Reading "The Design of Everyday Things"
+                    </li>
+</ul>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-gutter bg-surface-container-low dark:bg-surface-container-highest border-t-2 border-dashed border-outline-variant z-10">
+<div class="flex flex-col md:flex-row justify-between items-center py-unit px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto min-h-[80px]">
+<span class="font-headline-sm text-headline-sm text-primary">XU</span>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface my-4 md:my-0 text-center">
+                © 2024 XU • Built with Ink &amp; Pixels
+            </p>
+<div class="flex gap-4 items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-dashed decoration-2 hover:skew-x-2 transition-transform" href="#">Email</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-dashed decoration-2 hover:skew-x-2 transition-transform" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline decoration-dashed decoration-2 hover:skew-x-2 transition-transform" href="#">Dribbble</a>
+</div>
+</div>
+</footer>
+</body></html>
